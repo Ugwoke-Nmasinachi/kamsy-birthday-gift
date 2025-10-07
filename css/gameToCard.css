@@ -1,0 +1,117 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+.wrapper{
+    border: 1px solid #2c3e91;
+    padding: 20px;
+    box-shadow: 4px 4px 15px #2c3e91;
+    width: 500px;
+    
+}
+.wrapper .requestToPlayPage{
+    text-align: center;
+}
+.wrapper .gameResultPage{
+    text-align: center;
+    display: none;
+}
+.requestToPlayPage p, .gameResultPage p{
+    color: #2c3e91;
+    font-weight: 700;
+}
+.requestToPlayPage button, .gameResultPage button{
+    margin-top: 8px;
+    padding: 8px;
+    border-radius: 10px;
+    border-color: #2c3e91;
+    background-color: #2c3e91;
+    font-weight: 700;
+    transition: color .3s;
+    color: white;
+}
+.requestToPlayPage button:hover, .gameResultPage button:hover{
+    color: rgba(255, 255, 255, 0.8);
+}
+.requestToPlayPage a, .gameResultPage a{
+    text-decoration: underline;
+    color: white;
+    background-color: #2c3e91;
+    transition: color .3s;
+    text-decoration: none;
+}
+.requestToPlayPage a:hover, .gameResultPage a:hover{
+    color: rgba(255, 255, 255, 0.8);
+}
+.gamePage{
+    display: none;
+}
+/*styling game*/
+.gameBoard h2{
+    font-size: 20px;
+    color: #2c3e91;
+}
+#balloon-container{
+    position: relative;
+    height: 300px;
+    border: 1px solid #2c3e91;
+    overflow: hidden;
+}
+.balloon{
+    width: 50px;
+    height: 70px;
+    background-color: red;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position:absolute;
+    border: 1px solid black;
+    transition: transform 0.3s;
+}
+/*styling birthday card*/
+.wrapper .birthdayCardPage{
+    text-align: center;
+    display: none;
+}
+.birthdayCardPage h2{
+    border-bottom: 1px solid #2c3e91;
+    text-align: center;
+    color: #2c3e91;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+}
+.birthdayCardPage p{
+    color: #2c3e91;
+    font-weight: 600;
+}
+.btnBox button{
+    margin-top: 10px;
+    padding: 8px;
+    border-radius: 10px;
+    border-color: #2c3e91;
+    background-color: #2c3e91;
+    font-weight: 700;
+    transition: color .3s;
+    color: white;
+}
+.btnBox button a{
+    text-decoration: underline;
+    color: white;
+    background-color: #2c3e91;
+    transition: color .3s;
+    text-decoration: none;
+}
+.btnBox button a:hover{
+    color: rgba(255, 255, 255, 0.8);
+}
+
+@media screen and (width < 800px){
+    .wrapper{
+        width: 70%;
+    }
+}
+@media screen and (width < 320px){
+    main{
+        height: 100vh;
+    }
+}

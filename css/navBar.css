@@ -1,0 +1,41 @@
+*{
+    padding: 0;margin: 0;box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: white;
+}
+
+.navBarBox{
+    display: flex;
+    justify-content: center;
+    margin: 50px 0 60px 0;
+}
+.navBarBox nav{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    border: 1px solid rgba(44, 62, 145, 0.5);
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px #2c3e91;
+}
+nav a{
+    color: rgba(44, 62, 145, 0.7);
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover{
+    color: #2c3e91;
+}
+
+@media screen and (width <= 495px) {
+    .navBarBox nav{
+        width: 90%;
+    }
+}
+@media screen and (width <= 300px) {
+    .navBarBox nav{
+        flex-direction: column;
+        align-items: center;
+    }
+}

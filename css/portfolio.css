@@ -1,0 +1,20 @@
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+.wrapper{
+    border: 1px solid #2c3e91;
+    width: 450px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 4px 4px 10px #2c3e91;
+    background-color: #2c3e91;
+    padding: 40px;
+}
+h1{
+    background-color: #2c3e91;
+    color: white;
+}

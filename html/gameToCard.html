@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Css Links-->
+    <link rel="stylesheet" href="/css/navBar.css">
+    <link rel="stylesheet" href="/css/gameToCard.css">
+
+    <title>Card Page</title>
+</head>
+<body>
+    <audio src="/assets/audio/killin it girl.mp3" id="song" loop></audio>
+    <div class="navBarBox">
+        <nav>
+            <a href="/index.html">Home</a>
+            <a href="/html/gameToCard.html">Card</a>
+            <a href="/html/gallery.html">Gallery</a>
+            <a href="/html/portfolio.html">Portfolio</a>
+        </nav>
+    </div>
+    <main>
+        <div class="wrapper">
+            <div class="requestToPlayPage" >
+                <p>Viewing your card requires you to play a game. <br>Are you Interested?</p>
+                <button><a href="/index.html">Nahhhh</a></button>
+                <button id="playGameBtn">Let's play</button>
+            </div>
+            <div class="gamePage">
+                <div class="gameBoard">
+                    <h2>Pop at least 15 balloons!</h2>
+                    <p id="poppedNum"></p>
+                    <div id="balloon-container"></div>
+                </div>
+            </div>
+            <div class="gameResultPage winResultPage">
+                <p>You win! Click "View Card"</p>
+                <button id="playAgain">Play Again</button>
+                <button id="viewCard">View Card</button>
+            </div>
+             <div class="gameResultPage loseResultPage">
+                <p>Oh chim! Click "Try Again"</p>
+                <button><a href="/index.html">Go back home</a></button>
+                <button id="tryAgain">Try Again</button>
+            </div>
+            <div class="birthdayCardPage">
+                 <h2>New Chapter: 22</h2>
+                <p id="message"></p>
+                <div class="btnBox">
+                    <button><a href="/html/gallery.html">View your gallery!</a></button>
+                </div>
+                <p style="text-align: right;">-From Nma</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="/js/gameToCard.js"></script>
+    <script>
+        let song = document.getElementById('song');
+        song.currentTime = 5
+        song.play();
+    </script>
+</body>
+</html>
